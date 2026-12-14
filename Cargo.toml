@@ -1,9 +1,9 @@
 [package]
 name = "atlas-casefold"
-version = "26.1.0-a"
+version = "26.1.1-a"
 edition = "2024"
 rust-version = "1.88"
-license = "GPL-3.0-or-later"
+license = "MIT OR Apache-2.0"
 description = "The case-insensitive name fold of Linux casefold folders (ext4 and F2FS, Unicode 12.1): canonical decomposition, full case folding, default ignorables removed."
 repository = "https://github.com/05Narwhal/atlas-casefold"
 documentation = "https://disk-atlas.julianloy.com/docs"
