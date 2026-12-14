@@ -1,0 +1,26 @@
+[package]
+name = "atlas-casefold"
+version = "26.1.0-a"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-3.0-or-later"
+description = "The case-insensitive name fold of Linux casefold folders (ext4 and F2FS, Unicode 12.1): canonical decomposition, full case folding, default ignorables removed."
+repository = "https://github.com/05Narwhal/atlas-casefold"
+documentation = "https://disk-atlas.julianloy.com/docs"
+readme = "README.md"
+keywords = ["casefold", "unicode", "ext4", "f2fs", "filesystem"]
+categories = ["filesystem", "text-processing"]
+authors = ["Julian A. Loy"]
+
+[lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
+print_stdout = "warn"
+print_stderr = "warn"
+undocumented_unsafe_blocks = "deny"
