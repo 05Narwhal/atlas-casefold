@@ -4,6 +4,8 @@ The case-insensitive name fold of Linux casefold folders, as a small crate with 
 
 ext4 (feature `casefold`) and F2FS (`-O casefold`) store a name as it was written but find, compare and hash it by its folded form: canonical decomposition, full case folding, default ignorable code points removed, combining marks in canonical order, Unicode 12.1 (the kernel's `utf8-12.1.0`). A reader needs the fold to find a name written in another case; a writer needs it to hash a new name into the bucket the kernel looks in and to see that it equals an old one.
 
+## Quick start
+
 ```rust
 use atlas_casefold::{equivalent, fold};
 assert_eq!(fold("Straße".as_bytes()), fold("STRASSE".as_bytes()));
