@@ -7,9 +7,9 @@
 //! each name as it was written but finds and compares names by their folded
 //! form: canonical decomposition (NFD), full case folding, default ignorable
 //! code points removed, then the combining marks put in canonical order, as of
-//! Unicode 12.1 (the kernel's `utf8-12.1.0`, encoding 1). Code points that
-//! Unicode 12.1 does not assign are left alone, as the kernel's tables leave
-//! them.
+//! Unicode 12.1 (the kernel's `utf8-12.1.0`, encoding 1). Decompositions,
+//! foldings and combining classes cover only code points that Unicode 12.1
+//! assigns.
 //!
 //! The name hash a folder stores is taken over the folded name, so a writer
 //! needs the fold to put an entry where the kernel looks for it, and to find
@@ -22,6 +22,7 @@
 //! // Bytes that are not UTF-8 are compared as they are.
 //! assert_eq!(fold(b"\xff\xfeA"), b"\xff\xfeA");
 //! ```
+#![doc = include_str!("../docs/guide.md")]
 
 mod table;
 
